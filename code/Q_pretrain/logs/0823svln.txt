@@ -1,0 +1,995 @@
+Overriding: out_dir = ckpt/0823svln
+Overriding: resume_ckpt = ckpt/0823mae_svln/ckpt100000.pt
+1756047070.7302678 {'out_dir': 'ckpt/0823svln', 'eval_interval': 2000, 'log_interval': 100, 'eval_only': False, 'always_save_checkpoint': True, 'init_from': 'resume', 'resume_ckpt': 'ckpt/0823mae_svln/ckpt100000.pt', 'gradient_accumulation_steps': 1, 'batch_size': 128, 'block_size': 1300, 'max_seq_length': 25, 'decay_ratio': 0.5, 'use_SVLN': True, 'n_layer': 4, 'n_head': 12, 'n_embd': 768, 'dropout': 0.2, 'bias': False, 'pe2': 13, 'learning_rate': 1e-05, 'max_iters': 200000, 'weight_decay': 0.1, 'beta1': 0.9, 'beta2': 0.95, 'grad_clip': 1.0, 'target_update_tau': 0.005, 'decay_lr': True, 'warmup_iters': 1000, 'lr_decay_iters': 200000, 'min_lr': 1.0000000000000002e-06, 'device': 'cuda', 'dtype': 'float32'}
+tokens per iteration will be: 166,400
+Using 1351 scans
+Using 60 scans
+2679 data from 515 paths
+Using 10 scans
+6572 data from 1328 paths
+Resuming training from ckpt/0823mae_svln/ckpt100000.pt
+WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0
+WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0
+WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0
+WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0
+number of parameters: 29.50M
+[] ['mae_headI.0.weight', 'mae_headI.0.bias', 'mae_headI.2.weight', 'mae_headI.2.bias', 'mae_headT.0.weight', 'mae_headT.0.bias', 'mae_headT.2.weight', 'mae_headT.2.bias', 'mae_headA.0.weight', 'mae_headA.0.bias', 'mae_headA.2.weight', 'mae_headA.2.bias']
+num decayed parameter tensors: 22, with 30,502,656 parameters
+num non-decayed parameter tensors: 12, with 9,216 parameters
+using fused AdamW: False
+TRAIN CENT LOSS: tensor(272.7104, device='cuda:0') tensor(10.4839) end ratio: 0.0
+VAL CENT LOSS: tensor(277.6795, device='cuda:0') tensor(10.7266) end ratio: 0.0
+step 0: train loss 272.7104, val loss 277.6795
+iter 0: loss 269.3901, time 31841.71ms
+iter 100: loss 142.6262, time 812.13ms
+iter 200: loss 36.1477, time 876.01ms
+iter 300: loss 21.9665, time 782.71ms
+iter 400: loss 19.0204, time 908.62ms
+iter 500: loss 17.3148, time 732.78ms
+iter 600: loss 16.8879, time 749.66ms
+iter 700: loss 15.3701, time 827.64ms
+iter 800: loss 15.5893, time 751.99ms
+iter 900: loss 13.8478, time 681.28ms
+iter 1000: loss 13.7516, time 648.20ms
+iter 1100: loss 13.4395, time 955.97ms
+iter 1200: loss 12.3839, time 631.61ms
+iter 1300: loss 12.6379, time 607.62ms
+iter 1400: loss 11.1178, time 626.62ms
+iter 1500: loss 11.7924, time 594.06ms
+iter 1600: loss 11.3771, time 740.47ms
+iter 1700: loss 10.5790, time 642.14ms
+iter 1800: loss 11.1029, time 673.44ms
+iter 1900: loss 10.4435, time 670.23ms
+TRAIN CENT LOSS: tensor(9.7162, device='cuda:0') tensor(10.4792) end ratio: 0.0
+VAL CENT LOSS: tensor(10.1048, device='cuda:0') tensor(10.7288) end ratio: 0.0
+step 2000: train loss 9.7162, val loss 10.1048
+saving checkpoint to ckpt/0823svln
+iter 2000: loss 10.6334, time 22109.78ms
+iter 2100: loss 10.0621, time 604.64ms
+iter 2200: loss 9.5514, time 613.44ms
+iter 2300: loss 8.9916, time 632.78ms
+iter 2400: loss 8.9267, time 611.27ms
+iter 2500: loss 9.5265, time 619.29ms
+iter 2600: loss 9.5811, time 620.77ms
+iter 2700: loss 10.0851, time 608.82ms
+iter 2800: loss 8.6856, time 607.76ms
+iter 2900: loss 8.2215, time 573.38ms
+iter 3000: loss 9.1641, time 594.64ms
+iter 3100: loss 9.8684, time 571.50ms
+iter 3200: loss 9.2461, time 590.14ms
+iter 3300: loss 8.9616, time 618.03ms
+iter 3400: loss 8.7352, time 606.08ms
+iter 3500: loss 8.7503, time 570.10ms
+iter 3600: loss 9.1367, time 563.72ms
+iter 3700: loss 8.8080, time 562.85ms
+iter 3800: loss 9.8113, time 617.25ms
+iter 3900: loss 8.7899, time 640.48ms
+TRAIN CENT LOSS: tensor(8.9908, device='cuda:0') tensor(10.4825) end ratio: 0.0
+VAL CENT LOSS: tensor(9.0450, device='cuda:0') tensor(10.7296) end ratio: 0.0
+step 4000: train loss 8.9908, val loss 9.0450
+saving checkpoint to ckpt/0823svln
+iter 4000: loss 8.6977, time 22237.21ms
+iter 4100: loss 8.1306, time 637.31ms
+iter 4200: loss 8.6033, time 642.13ms
+iter 4300: loss 8.8895, time 672.26ms
+iter 4400: loss 8.8928, time 687.73ms
+iter 4500: loss 8.4755, time 795.73ms
+iter 4600: loss 8.2528, time 945.14ms
+iter 4700: loss 8.7651, time 851.10ms
+iter 4800: loss 8.7678, time 761.48ms
+iter 4900: loss 8.0758, time 653.15ms
+iter 5000: loss 8.4855, time 739.87ms
+iter 5100: loss 8.9656, time 735.20ms
+iter 5200: loss 8.4944, time 733.99ms
+iter 5300: loss 8.5537, time 707.25ms
+iter 5400: loss 8.4630, time 976.41ms
+iter 5500: loss 7.7803, time 723.19ms
+iter 5600: loss 7.9903, time 620.53ms
+iter 5700: loss 7.6472, time 739.16ms
+iter 5800: loss 9.2139, time 669.90ms
+iter 5900: loss 8.2507, time 708.39ms
+TRAIN CENT LOSS: tensor(8.7506, device='cuda:0') tensor(10.4855) end ratio: 0.0
+VAL CENT LOSS: tensor(8.8845, device='cuda:0') tensor(10.7296) end ratio: 0.0
+step 6000: train loss 8.7506, val loss 8.8845
+saving checkpoint to ckpt/0823svln
+iter 6000: loss 8.4958, time 22591.22ms
+iter 6100: loss 8.3416, time 684.82ms
+iter 6200: loss 8.4965, time 717.01ms
+iter 6300: loss 8.5216, time 949.56ms
+iter 6400: loss 8.1696, time 689.16ms
+iter 6500: loss 8.1736, time 692.65ms
+iter 6600: loss 7.8645, time 681.89ms
+iter 6700: loss 8.1702, time 677.48ms
+iter 6800: loss 8.1291, time 618.63ms
+iter 6900: loss 8.3351, time 644.82ms
+iter 7000: loss 8.0218, time 623.51ms
+iter 7100: loss 8.0487, time 666.94ms
+iter 7200: loss 8.3768, time 778.84ms
+iter 7300: loss 8.3181, time 574.79ms
+iter 7400: loss 8.0558, time 604.15ms
+iter 7500: loss 8.1056, time 529.53ms
+iter 7600: loss 8.2592, time 634.68ms
+iter 7700: loss 7.9722, time 636.65ms
+iter 7800: loss 7.9876, time 823.14ms
+iter 7900: loss 7.4186, time 765.90ms
+TRAIN CENT LOSS: tensor(8.6644, device='cuda:0') tensor(10.4759) end ratio: 0.0
+VAL CENT LOSS: tensor(8.7924, device='cuda:0') tensor(10.7287) end ratio: 0.0
+step 8000: train loss 8.6644, val loss 8.7924
+saving checkpoint to ckpt/0823svln
+iter 8000: loss 7.7812, time 21793.70ms
+iter 8100: loss 8.5114, time 713.01ms
+iter 8200: loss 7.9574, time 705.49ms
+iter 8300: loss 8.5818, time 577.41ms
+iter 8400: loss 7.7593, time 647.05ms
+iter 8500: loss 8.0500, time 559.03ms
+iter 8600: loss 7.9926, time 620.22ms
+iter 8700: loss 7.4554, time 553.12ms
+iter 8800: loss 7.8741, time 572.13ms
+iter 8900: loss 8.7864, time 623.43ms
+iter 9000: loss 7.8515, time 559.03ms
+iter 9100: loss 7.8028, time 604.90ms
+iter 9200: loss 8.5240, time 786.10ms
+iter 9300: loss 8.0871, time 579.24ms
+iter 9400: loss 7.9298, time 712.33ms
+iter 9500: loss 7.7728, time 619.69ms
+iter 9600: loss 7.9353, time 626.53ms
+iter 9700: loss 7.7393, time 625.77ms
+iter 9800: loss 7.8313, time 768.98ms
+iter 9900: loss 7.5155, time 714.20ms
+TRAIN CENT LOSS: tensor(8.4497, device='cuda:0') tensor(10.4711) end ratio: 0.0
+VAL CENT LOSS: tensor(8.7518, device='cuda:0') tensor(10.7305) end ratio: 0.0
+step 10000: train loss 8.4497, val loss 8.7518
+saving checkpoint to ckpt/0823svln
+iter 10000: loss 8.1703, time 22710.94ms
+iter 10100: loss 7.7800, time 602.98ms
+iter 10200: loss 8.0891, time 556.37ms
+iter 10300: loss 7.8773, time 820.40ms
+iter 10400: loss 7.6891, time 623.25ms
+iter 10500: loss 7.7851, time 625.39ms
+iter 10600: loss 8.1665, time 706.65ms
+iter 10700: loss 8.0409, time 604.02ms
+iter 10800: loss 7.6120, time 621.65ms
+iter 10900: loss 7.9125, time 565.00ms
+iter 11000: loss 7.9651, time 710.64ms
+iter 11100: loss 8.2727, time 671.05ms
+iter 11200: loss 7.9638, time 600.34ms
+iter 11300: loss 7.6907, time 637.41ms
+iter 11400: loss 7.7237, time 602.06ms
+iter 11500: loss 7.7555, time 533.14ms
+iter 11600: loss 7.7601, time 577.73ms
+iter 11700: loss 8.2698, time 620.23ms
+iter 11800: loss 7.4862, time 593.35ms
+iter 11900: loss 7.9896, time 576.28ms
+TRAIN CENT LOSS: tensor(8.2924, device='cuda:0') tensor(10.4834) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5880, device='cuda:0') tensor(10.7313) end ratio: 0.0
+step 12000: train loss 8.2923, val loss 8.5880
+saving checkpoint to ckpt/0823svln
+iter 12000: loss 7.0664, time 31732.03ms
+iter 12100: loss 8.4175, time 784.73ms
+iter 12200: loss 8.2364, time 595.01ms
+iter 12300: loss 7.8836, time 599.37ms
+iter 12400: loss 7.8064, time 646.91ms
+iter 12500: loss 7.6694, time 727.07ms
+iter 12600: loss 7.5341, time 713.31ms
+iter 12700: loss 7.2928, time 634.14ms
+iter 12800: loss 7.8344, time 669.13ms
+iter 12900: loss 7.7691, time 717.19ms
+iter 13000: loss 7.8045, time 596.03ms
+iter 13100: loss 7.6480, time 639.80ms
+iter 13200: loss 7.6491, time 1010.21ms
+iter 13300: loss 7.6574, time 799.40ms
+iter 13400: loss 7.2690, time 823.97ms
+iter 13500: loss 7.4995, time 817.61ms
+iter 13600: loss 7.9517, time 835.73ms
+iter 13700: loss 7.6387, time 677.49ms
+iter 13800: loss 7.3090, time 711.33ms
+iter 13900: loss 8.2509, time 761.88ms
+TRAIN CENT LOSS: tensor(8.0799, device='cuda:0') tensor(10.4890) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5154, device='cuda:0') tensor(10.7301) end ratio: 0.0
+step 14000: train loss 8.0799, val loss 8.5154
+saving checkpoint to ckpt/0823svln
+iter 14000: loss 7.6806, time 22353.83ms
+iter 14100: loss 7.5495, time 723.87ms
+iter 14200: loss 7.5390, time 635.02ms
+iter 14300: loss 8.1332, time 619.70ms
+iter 14400: loss 7.3903, time 580.11ms
+iter 14500: loss 7.9750, time 529.93ms
+iter 14600: loss 7.3047, time 720.62ms
+iter 14700: loss 7.8115, time 605.75ms
+iter 14800: loss 7.2118, time 530.33ms
+iter 14900: loss 7.2245, time 603.27ms
+iter 15000: loss 7.4294, time 609.83ms
+iter 15100: loss 7.6177, time 614.63ms
+iter 15200: loss 7.3031, time 593.66ms
+iter 15300: loss 8.0289, time 596.20ms
+iter 15400: loss 7.0400, time 602.73ms
+iter 15500: loss 7.9503, time 624.54ms
+iter 15600: loss 7.3433, time 608.36ms
+iter 15700: loss 7.9413, time 656.54ms
+iter 15800: loss 7.8441, time 648.17ms
+iter 15900: loss 7.5772, time 588.66ms
+TRAIN CENT LOSS: tensor(7.9880, device='cuda:0') tensor(10.4773) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5533, device='cuda:0') tensor(10.7305) end ratio: 0.0
+step 16000: train loss 7.9880, val loss 8.5533
+saving checkpoint to ckpt/0823svln
+iter 16000: loss 7.0333, time 21639.91ms
+iter 16100: loss 7.3690, time 884.47ms
+iter 16200: loss 7.3935, time 749.64ms
+iter 16300: loss 7.3609, time 743.42ms
+iter 16400: loss 7.4831, time 679.35ms
+iter 16500: loss 7.4128, time 716.15ms
+iter 16600: loss 7.6146, time 589.73ms
+iter 16700: loss 7.4056, time 591.16ms
+iter 16800: loss 8.0799, time 605.42ms
+iter 16900: loss 7.5027, time 612.44ms
+iter 17000: loss 7.6274, time 690.90ms
+iter 17100: loss 7.3962, time 599.26ms
+iter 17200: loss 7.8055, time 572.61ms
+iter 17300: loss 7.3997, time 603.95ms
+iter 17400: loss 6.7941, time 639.53ms
+iter 17500: loss 7.5588, time 675.33ms
+iter 17600: loss 7.1416, time 651.40ms
+iter 17700: loss 7.5799, time 567.35ms
+iter 17800: loss 7.8534, time 570.93ms
+iter 17900: loss 7.6459, time 634.28ms
+TRAIN CENT LOSS: tensor(7.8586, device='cuda:0') tensor(10.4769) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5797, device='cuda:0') tensor(10.7302) end ratio: 0.0
+step 18000: train loss 7.8586, val loss 8.5797
+saving checkpoint to ckpt/0823svln
+iter 18000: loss 7.5997, time 21446.25ms
+iter 18100: loss 7.7366, time 635.38ms
+iter 18200: loss 7.7752, time 738.62ms
+iter 18300: loss 6.9979, time 572.58ms
+iter 18400: loss 7.1558, time 660.75ms
+iter 18500: loss 7.0935, time 724.41ms
+iter 18600: loss 7.2657, time 749.14ms
+iter 18700: loss 7.7178, time 660.47ms
+iter 18800: loss 7.4395, time 655.89ms
+iter 18900: loss 7.0647, time 680.03ms
+iter 19000: loss 7.3020, time 769.77ms
+iter 19100: loss 7.6004, time 874.56ms
+iter 19200: loss 7.0852, time 788.49ms
+iter 19300: loss 6.9866, time 789.01ms
+iter 19400: loss 7.0073, time 994.50ms
+iter 19500: loss 7.2098, time 741.15ms
+iter 19600: loss 7.5121, time 738.38ms
+iter 19700: loss 7.8228, time 792.04ms
+iter 19800: loss 7.2909, time 777.41ms
+iter 19900: loss 6.8321, time 747.48ms
+TRAIN CENT LOSS: tensor(7.7768, device='cuda:0') tensor(10.4801) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4895, device='cuda:0') tensor(10.7267) end ratio: 0.0
+step 20000: train loss 7.7768, val loss 8.4895
+saving checkpoint to ckpt/0823svln
+iter 20000: loss 7.4862, time 21779.45ms
+iter 20100: loss 7.2551, time 837.60ms
+iter 20200: loss 7.3909, time 828.58ms
+iter 20300: loss 7.6160, time 878.15ms
+iter 20400: loss 7.4023, time 891.68ms
+iter 20500: loss 6.9462, time 820.29ms
+iter 20600: loss 7.2302, time 820.30ms
+iter 20700: loss 7.3569, time 740.96ms
+iter 20800: loss 7.6423, time 766.32ms
+iter 20900: loss 7.1370, time 744.42ms
+iter 21000: loss 7.3263, time 711.33ms
+iter 21100: loss 7.1890, time 785.04ms
+iter 21200: loss 6.8630, time 753.03ms
+iter 21300: loss 7.4641, time 740.44ms
+iter 21400: loss 6.8729, time 849.55ms
+iter 21500: loss 6.9886, time 625.60ms
+iter 21600: loss 7.1568, time 611.45ms
+iter 21700: loss 7.6711, time 755.85ms
+iter 21800: loss 6.8207, time 587.59ms
+iter 21900: loss 7.4230, time 568.50ms
+TRAIN CENT LOSS: tensor(7.6789, device='cuda:0') tensor(10.4887) end ratio: 0.0
+VAL CENT LOSS: tensor(8.3897, device='cuda:0') tensor(10.7308) end ratio: 0.0
+step 22000: train loss 7.6789, val loss 8.3897
+saving checkpoint to ckpt/0823svln
+iter 22000: loss 7.3110, time 24042.38ms
+iter 22100: loss 7.1689, time 626.56ms
+iter 22200: loss 7.0590, time 1008.72ms
+iter 22300: loss 6.7060, time 685.47ms
+iter 22400: loss 7.1470, time 682.24ms
+iter 22500: loss 7.2687, time 665.87ms
+iter 22600: loss 7.6678, time 619.22ms
+iter 22700: loss 6.6940, time 587.26ms
+iter 22800: loss 7.3297, time 779.58ms
+iter 22900: loss 6.8934, time 593.76ms
+iter 23000: loss 6.9590, time 681.20ms
+iter 23100: loss 6.8307, time 606.46ms
+iter 23200: loss 6.7842, time 602.48ms
+iter 23300: loss 6.8147, time 627.86ms
+iter 23400: loss 7.4148, time 640.74ms
+iter 23500: loss 7.8121, time 587.55ms
+iter 23600: loss 7.1078, time 696.79ms
+iter 23700: loss 7.1388, time 643.56ms
+iter 23800: loss 7.0129, time 663.25ms
+iter 23900: loss 7.0642, time 669.42ms
+TRAIN CENT LOSS: tensor(7.7638, device='cuda:0') tensor(10.4803) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5721, device='cuda:0') tensor(10.7332) end ratio: 0.0
+step 24000: train loss 7.7638, val loss 8.5721
+saving checkpoint to ckpt/0823svln
+iter 24000: loss 7.3042, time 21209.93ms
+iter 24100: loss 7.6113, time 577.00ms
+iter 24200: loss 7.0455, time 599.54ms
+iter 24300: loss 7.2622, time 614.45ms
+iter 24400: loss 6.8370, time 687.98ms
+iter 24500: loss 7.7356, time 620.78ms
+iter 24600: loss 7.0589, time 597.18ms
+iter 24700: loss 7.4896, time 555.58ms
+iter 24800: loss 6.9798, time 574.01ms
+iter 24900: loss 6.9495, time 506.70ms
+iter 25000: loss 7.5373, time 619.49ms
+iter 25100: loss 7.2322, time 639.86ms
+iter 25200: loss 7.4551, time 613.60ms
+iter 25300: loss 7.0365, time 606.28ms
+iter 25400: loss 7.4493, time 581.00ms
+iter 25500: loss 6.7745, time 654.37ms
+iter 25600: loss 7.2520, time 606.29ms
+iter 25700: loss 6.7725, time 572.20ms
+iter 25800: loss 7.1074, time 600.72ms
+iter 25900: loss 6.8211, time 606.84ms
+TRAIN CENT LOSS: tensor(7.6267, device='cuda:0') tensor(10.4768) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4184, device='cuda:0') tensor(10.7324) end ratio: 0.0
+step 26000: train loss 7.6267, val loss 8.4184
+saving checkpoint to ckpt/0823svln
+iter 26000: loss 7.1979, time 21995.54ms
+iter 26100: loss 7.3990, time 583.36ms
+iter 26200: loss 6.9089, time 621.89ms
+iter 26300: loss 7.4812, time 591.70ms
+iter 26400: loss 6.6826, time 745.75ms
+iter 26500: loss 7.1244, time 797.69ms
+iter 26600: loss 6.7693, time 844.34ms
+iter 26700: loss 7.4692, time 784.81ms
+iter 26800: loss 7.1005, time 849.13ms
+iter 26900: loss 7.2067, time 754.86ms
+iter 27000: loss 6.7326, time 801.67ms
+iter 27100: loss 6.9625, time 791.07ms
+iter 27200: loss 7.1807, time 770.59ms
+iter 27300: loss 6.9032, time 810.11ms
+iter 27400: loss 7.1690, time 839.19ms
+iter 27500: loss 6.9135, time 808.73ms
+iter 27600: loss 7.2186, time 781.25ms
+iter 27700: loss 6.8355, time 817.93ms
+iter 27800: loss 6.9032, time 814.36ms
+iter 27900: loss 7.0100, time 842.15ms
+TRAIN CENT LOSS: tensor(7.5248, device='cuda:0') tensor(10.4838) end ratio: 0.0
+VAL CENT LOSS: tensor(8.2843, device='cuda:0') tensor(10.7266) end ratio: 0.0
+step 28000: train loss 7.5248, val loss 8.2843
+saving checkpoint to ckpt/0823svln
+iter 28000: loss 7.5258, time 21700.13ms
+iter 28100: loss 6.5052, time 601.86ms
+iter 28200: loss 7.3326, time 637.01ms
+iter 28300: loss 6.4666, time 651.59ms
+iter 28400: loss 7.0107, time 627.13ms
+iter 28500: loss 6.6242, time 632.89ms
+iter 28600: loss 6.7572, time 653.99ms
+iter 28700: loss 7.7276, time 683.92ms
+iter 28800: loss 6.8325, time 664.21ms
+iter 28900: loss 7.0896, time 556.98ms
+iter 29000: loss 6.9498, time 605.39ms
+iter 29100: loss 7.1453, time 841.36ms
+iter 29200: loss 7.0465, time 610.48ms
+iter 29300: loss 7.0553, time 607.32ms
+iter 29400: loss 7.2521, time 602.96ms
+iter 29500: loss 7.1837, time 620.91ms
+iter 29600: loss 7.0879, time 631.50ms
+iter 29700: loss 6.9721, time 575.65ms
+iter 29800: loss 7.2057, time 629.78ms
+iter 29900: loss 6.5686, time 594.40ms
+TRAIN CENT LOSS: tensor(7.4498, device='cuda:0') tensor(10.4837) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4399, device='cuda:0') tensor(10.7284) end ratio: 0.0
+step 30000: train loss 7.4498, val loss 8.4399
+saving checkpoint to ckpt/0823svln
+iter 30000: loss 6.6468, time 22615.93ms
+iter 30100: loss 6.6266, time 621.30ms
+iter 30200: loss 7.3380, time 570.48ms
+iter 30300: loss 7.1229, time 620.55ms
+iter 30400: loss 7.1968, time 575.18ms
+iter 30500: loss 7.1515, time 555.22ms
+iter 30600: loss 7.1313, time 580.85ms
+iter 30700: loss 7.1567, time 629.46ms
+iter 30800: loss 6.6660, time 573.59ms
+iter 30900: loss 6.9018, time 607.62ms
+iter 31000: loss 6.2216, time 605.42ms
+iter 31100: loss 6.8572, time 601.27ms
+iter 31200: loss 6.9938, time 605.92ms
+iter 31300: loss 7.2084, time 624.79ms
+iter 31400: loss 6.9449, time 630.53ms
+iter 31500: loss 7.2076, time 579.64ms
+iter 31600: loss 6.7078, time 600.06ms
+iter 31700: loss 6.8760, time 556.02ms
+iter 31800: loss 6.7743, time 626.14ms
+iter 31900: loss 6.8821, time 588.94ms
+TRAIN CENT LOSS: tensor(7.5252, device='cuda:0') tensor(10.4749) end ratio: 0.0
+VAL CENT LOSS: tensor(8.6260, device='cuda:0') tensor(10.7299) end ratio: 0.0
+step 32000: train loss 7.5252, val loss 8.6260
+saving checkpoint to ckpt/0823svln
+iter 32000: loss 6.6742, time 24882.48ms
+iter 32100: loss 6.3904, time 608.06ms
+iter 32200: loss 6.9724, time 589.02ms
+iter 32300: loss 7.1966, time 597.40ms
+iter 32400: loss 7.2106, time 579.42ms
+iter 32500: loss 6.4506, time 618.37ms
+iter 32600: loss 6.9009, time 607.10ms
+iter 32700: loss 7.1915, time 608.65ms
+iter 32800: loss 6.8798, time 636.64ms
+iter 32900: loss 7.5895, time 579.39ms
+iter 33000: loss 6.4906, time 632.28ms
+iter 33100: loss 7.2392, time 689.60ms
+iter 33200: loss 7.4549, time 654.35ms
+iter 33300: loss 6.6796, time 710.47ms
+iter 33400: loss 6.6501, time 661.73ms
+iter 33500: loss 6.7430, time 669.39ms
+iter 33600: loss 6.4659, time 728.32ms
+iter 33700: loss 6.5770, time 633.68ms
+iter 33800: loss 6.8969, time 603.30ms
+iter 33900: loss 6.6688, time 649.21ms
+TRAIN CENT LOSS: tensor(7.4098, device='cuda:0') tensor(10.4837) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4079, device='cuda:0') tensor(10.7293) end ratio: 0.0
+step 34000: train loss 7.4098, val loss 8.4079
+saving checkpoint to ckpt/0823svln
+iter 34000: loss 7.1722, time 21523.58ms
+iter 34100: loss 6.1541, time 693.78ms
+iter 34200: loss 6.3729, time 624.54ms
+iter 34300: loss 6.4682, time 641.58ms
+iter 34400: loss 7.1717, time 645.40ms
+iter 34500: loss 6.3509, time 708.37ms
+iter 34600: loss 6.6884, time 646.68ms
+iter 34700: loss 6.2186, time 610.40ms
+iter 34800: loss 6.5767, time 604.18ms
+iter 34900: loss 6.5391, time 631.43ms
+iter 35000: loss 7.0369, time 678.65ms
+iter 35100: loss 6.9549, time 614.74ms
+iter 35200: loss 7.0605, time 617.64ms
+iter 35300: loss 6.8963, time 578.46ms
+iter 35400: loss 7.2303, time 532.50ms
+iter 35500: loss 6.5879, time 602.39ms
+iter 35600: loss 6.8484, time 572.49ms
+iter 35700: loss 6.8395, time 542.73ms
+iter 35800: loss 6.7467, time 595.75ms
+iter 35900: loss 6.8091, time 614.24ms
+TRAIN CENT LOSS: tensor(7.3315, device='cuda:0') tensor(10.4676) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4757, device='cuda:0') tensor(10.7301) end ratio: 0.0
+step 36000: train loss 7.3315, val loss 8.4757
+saving checkpoint to ckpt/0823svln
+iter 36000: loss 6.7233, time 21389.72ms
+iter 36100: loss 6.7046, time 614.93ms
+iter 36200: loss 6.9146, time 585.17ms
+iter 36300: loss 6.8158, time 576.17ms
+iter 36400: loss 6.8756, time 647.88ms
+iter 36500: loss 7.2760, time 582.40ms
+iter 36600: loss 6.4319, time 566.99ms
+iter 36700: loss 7.1037, time 629.49ms
+iter 36800: loss 7.1678, time 628.12ms
+iter 36900: loss 7.3830, time 620.01ms
+iter 37000: loss 6.9051, time 594.20ms
+iter 37100: loss 6.5450, time 597.02ms
+iter 37200: loss 6.5464, time 620.37ms
+iter 37300: loss 6.3430, time 590.51ms
+iter 37400: loss 6.6877, time 606.02ms
+iter 37500: loss 7.2213, time 607.92ms
+iter 37600: loss 6.6471, time 613.08ms
+iter 37700: loss 7.3122, time 596.52ms
+iter 37800: loss 7.2188, time 632.24ms
+iter 37900: loss 6.9255, time 525.87ms
+TRAIN CENT LOSS: tensor(7.3130, device='cuda:0') tensor(10.4780) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5058, device='cuda:0') tensor(10.7282) end ratio: 0.0
+step 38000: train loss 7.3130, val loss 8.5058
+saving checkpoint to ckpt/0823svln
+iter 38000: loss 6.7930, time 23752.67ms
+iter 38100: loss 7.0129, time 648.17ms
+iter 38200: loss 6.9498, time 702.73ms
+iter 38300: loss 7.2861, time 649.74ms
+iter 38400: loss 6.6834, time 624.20ms
+iter 38500: loss 6.6322, time 672.24ms
+iter 38600: loss 6.6476, time 627.07ms
+iter 38700: loss 6.8399, time 693.68ms
+iter 38800: loss 6.5796, time 636.69ms
+iter 38900: loss 6.8009, time 665.55ms
+iter 39000: loss 6.5677, time 633.40ms
+iter 39100: loss 6.3115, time 643.86ms
+iter 39200: loss 6.4905, time 961.41ms
+iter 39300: loss 6.8498, time 653.47ms
+iter 39400: loss 7.0374, time 628.88ms
+iter 39500: loss 6.6719, time 637.93ms
+iter 39600: loss 7.1398, time 636.61ms
+iter 39700: loss 6.3069, time 626.70ms
+iter 39800: loss 6.5059, time 600.94ms
+iter 39900: loss 7.0467, time 598.88ms
+TRAIN CENT LOSS: tensor(7.1915, device='cuda:0') tensor(10.4778) end ratio: 0.0
+VAL CENT LOSS: tensor(8.0846, device='cuda:0') tensor(10.7279) end ratio: 0.0
+step 40000: train loss 7.1915, val loss 8.0846
+saving checkpoint to ckpt/0823svln
+iter 40000: loss 6.5766, time 21176.01ms
+iter 40100: loss 7.1222, time 607.42ms
+iter 40200: loss 6.6772, time 598.20ms
+iter 40300: loss 6.6825, time 590.40ms
+iter 40400: loss 5.9261, time 6772.00ms
+iter 40500: loss 6.7907, time 779.66ms
+iter 40600: loss 6.1964, time 819.72ms
+iter 40700: loss 6.8767, time 778.14ms
+iter 40800: loss 6.5078, time 728.52ms
+iter 40900: loss 6.7963, time 739.43ms
+iter 41000: loss 6.3484, time 739.95ms
+iter 41100: loss 7.0283, time 775.04ms
+iter 41200: loss 7.2044, time 775.30ms
+iter 41300: loss 6.4485, time 656.31ms
+iter 41400: loss 6.8322, time 601.00ms
+iter 41500: loss 6.5748, time 613.64ms
+iter 41600: loss 6.8052, time 588.22ms
+iter 41700: loss 6.2077, time 557.87ms
+iter 41800: loss 6.9292, time 616.10ms
+iter 41900: loss 6.4180, time 600.31ms
+TRAIN CENT LOSS: tensor(6.9836, device='cuda:0') tensor(10.4793) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4661, device='cuda:0') tensor(10.7300) end ratio: 0.0
+step 42000: train loss 6.9836, val loss 8.4661
+saving checkpoint to ckpt/0823svln
+iter 42000: loss 7.2365, time 21038.42ms
+iter 42100: loss 7.2017, time 570.03ms
+iter 42200: loss 6.8715, time 606.39ms
+iter 42300: loss 6.8716, time 593.26ms
+iter 42400: loss 6.7057, time 600.01ms
+iter 42500: loss 6.4311, time 567.17ms
+iter 42600: loss 6.4731, time 528.92ms
+iter 42700: loss 6.4089, time 597.81ms
+iter 42800: loss 6.6241, time 640.19ms
+iter 42900: loss 6.4611, time 622.97ms
+iter 43000: loss 6.0743, time 614.30ms
+iter 43100: loss 6.3949, time 644.68ms
+iter 43200: loss 6.8613, time 628.32ms
+iter 43300: loss 6.7307, time 706.24ms
+iter 43400: loss 6.6158, time 662.34ms
+iter 43500: loss 5.9239, time 670.61ms
+iter 43600: loss 6.6836, time 704.65ms
+iter 43700: loss 6.8921, time 584.52ms
+iter 43800: loss 7.1769, time 579.70ms
+iter 43900: loss 6.7531, time 618.46ms
+TRAIN CENT LOSS: tensor(7.1639, device='cuda:0') tensor(10.4856) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5183, device='cuda:0') tensor(10.7287) end ratio: 0.0
+step 44000: train loss 7.1639, val loss 8.5183
+saving checkpoint to ckpt/0823svln
+iter 44000: loss 6.2058, time 21565.45ms
+iter 44100: loss 7.3620, time 601.67ms
+iter 44200: loss 6.3576, time 587.99ms
+iter 44300: loss 6.5088, time 573.86ms
+iter 44400: loss 6.3370, time 566.02ms
+iter 44500: loss 6.2329, time 587.62ms
+iter 44600: loss 6.7741, time 620.79ms
+iter 44700: loss 6.0515, time 605.39ms
+iter 44800: loss 6.1667, time 587.46ms
+iter 44900: loss 6.4735, time 571.01ms
+iter 45000: loss 7.0041, time 555.56ms
+iter 45100: loss 6.6664, time 598.21ms
+iter 45200: loss 6.8474, time 606.68ms
+iter 45300: loss 6.2705, time 618.90ms
+iter 45400: loss 6.7193, time 628.88ms
+iter 45500: loss 6.8245, time 585.13ms
+iter 45600: loss 6.5210, time 557.37ms
+iter 45700: loss 7.1442, time 603.94ms
+iter 45800: loss 7.1390, time 560.83ms
+iter 45900: loss 6.3765, time 603.63ms
+TRAIN CENT LOSS: tensor(7.0339, device='cuda:0') tensor(10.4929) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5377, device='cuda:0') tensor(10.7284) end ratio: 0.0
+step 46000: train loss 7.0339, val loss 8.5377
+saving checkpoint to ckpt/0823svln
+iter 46000: loss 6.7604, time 21600.67ms
+iter 46100: loss 6.2761, time 602.46ms
+iter 46200: loss 5.8694, time 733.79ms
+iter 46300: loss 6.5170, time 750.97ms
+iter 46400: loss 6.7833, time 816.42ms
+iter 46500: loss 6.4679, time 791.67ms
+iter 46600: loss 6.6049, time 799.89ms
+iter 46700: loss 6.2785, time 762.15ms
+iter 46800: loss 7.1151, time 826.11ms
+iter 46900: loss 6.4413, time 715.24ms
+iter 47000: loss 6.7035, time 618.33ms
+iter 47100: loss 6.2034, time 681.50ms
+iter 47200: loss 6.2402, time 581.01ms
+iter 47300: loss 6.5085, time 648.02ms
+iter 47400: loss 6.5043, time 600.86ms
+iter 47500: loss 6.7665, time 610.40ms
+iter 47600: loss 6.3047, time 639.68ms
+iter 47700: loss 7.1826, time 637.88ms
+iter 47800: loss 6.7747, time 653.20ms
+iter 47900: loss 6.9562, time 580.36ms
+TRAIN CENT LOSS: tensor(6.9923, device='cuda:0') tensor(10.4861) end ratio: 0.0
+VAL CENT LOSS: tensor(8.1946, device='cuda:0') tensor(10.7293) end ratio: 0.0
+step 48000: train loss 6.9923, val loss 8.1946
+saving checkpoint to ckpt/0823svln
+iter 48000: loss 6.6338, time 21721.40ms
+iter 48100: loss 7.1623, time 610.29ms
+iter 48200: loss 6.0439, time 594.35ms
+iter 48300: loss 6.5147, time 611.64ms
+iter 48400: loss 6.9390, time 595.99ms
+iter 48500: loss 6.0657, time 592.80ms
+iter 48600: loss 6.9341, time 543.07ms
+iter 48700: loss 6.8118, time 590.63ms
+iter 48800: loss 6.8255, time 507.50ms
+iter 48900: loss 6.3440, time 629.79ms
+iter 49000: loss 6.9144, time 621.49ms
+iter 49100: loss 5.6528, time 685.01ms
+iter 49200: loss 6.3310, time 651.53ms
+iter 49300: loss 7.3145, time 703.55ms
+iter 49400: loss 6.8656, time 697.94ms
+iter 49500: loss 6.8503, time 618.26ms
+iter 49600: loss 6.7410, time 561.06ms
+iter 49700: loss 6.0847, time 589.05ms
+iter 49800: loss 6.4750, time 600.15ms
+iter 49900: loss 6.7896, time 598.45ms
+TRAIN CENT LOSS: tensor(7.1150, device='cuda:0') tensor(10.4857) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5297, device='cuda:0') tensor(10.7314) end ratio: 0.0
+step 50000: train loss 7.1150, val loss 8.5297
+saving checkpoint to ckpt/0823svln
+iter 50000: loss 6.3717, time 22486.07ms
+iter 50100: loss 6.4246, time 586.30ms
+iter 50200: loss 6.3481, time 616.59ms
+iter 50300: loss 6.5716, time 616.21ms
+iter 50400: loss 6.9433, time 557.28ms
+iter 50500: loss 6.4178, time 623.16ms
+iter 50600: loss 6.7502, time 593.30ms
+iter 50700: loss 6.4933, time 599.72ms
+iter 50800: loss 6.4089, time 616.96ms
+iter 50900: loss 7.3784, time 594.91ms
+iter 51000: loss 6.5704, time 583.86ms
+iter 51100: loss 6.9911, time 600.89ms
+iter 51200: loss 6.8134, time 586.54ms
+iter 51300: loss 6.2062, time 600.22ms
+iter 51400: loss 6.4288, time 584.76ms
+iter 51500: loss 6.2016, time 508.70ms
+iter 51600: loss 6.2313, time 580.91ms
+iter 51700: loss 6.7348, time 580.91ms
+iter 51800: loss 6.8558, time 613.38ms
+iter 51900: loss 6.0216, time 596.69ms
+TRAIN CENT LOSS: tensor(6.9770, device='cuda:0') tensor(10.4721) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4213, device='cuda:0') tensor(10.7284) end ratio: 0.0
+step 52000: train loss 6.9770, val loss 8.4212
+saving checkpoint to ckpt/0823svln
+iter 52000: loss 6.5369, time 22739.08ms
+iter 52100: loss 6.2436, time 624.89ms
+iter 52200: loss 6.3533, time 581.05ms
+iter 52300: loss 6.9188, time 437.42ms
+iter 52400: loss 7.0565, time 590.98ms
+iter 52500: loss 6.4395, time 600.65ms
+iter 52600: loss 6.6314, time 612.44ms
+iter 52700: loss 6.1945, time 588.24ms
+iter 52800: loss 7.1838, time 855.65ms
+iter 52900: loss 6.3428, time 812.93ms
+iter 53000: loss 6.5660, time 792.13ms
+iter 53100: loss 6.9862, time 822.95ms
+iter 53200: loss 5.9412, time 775.25ms
+iter 53300: loss 6.6100, time 802.69ms
+iter 53400: loss 6.0218, time 796.93ms
+iter 53500: loss 6.4141, time 743.41ms
+iter 53600: loss 5.8814, time 606.66ms
+iter 53700: loss 6.6989, time 594.21ms
+iter 53800: loss 6.5165, time 622.78ms
+iter 53900: loss 6.7149, time 627.55ms
+TRAIN CENT LOSS: tensor(6.8398, device='cuda:0') tensor(10.4861) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5505, device='cuda:0') tensor(10.7260) end ratio: 0.0
+step 54000: train loss 6.8398, val loss 8.5505
+saving checkpoint to ckpt/0823svln
+iter 54000: loss 6.1259, time 24894.18ms
+iter 54100: loss 6.9813, time 617.50ms
+iter 54200: loss 6.2058, time 628.66ms
+iter 54300: loss 6.6841, time 625.66ms
+iter 54400: loss 6.9573, time 620.45ms
+iter 54500: loss 6.0393, time 559.02ms
+iter 54600: loss 6.7345, time 600.72ms
+iter 54700: loss 6.2396, time 610.58ms
+iter 54800: loss 6.2974, time 614.63ms
+iter 54900: loss 6.0013, time 604.05ms
+iter 55000: loss 6.2037, time 583.80ms
+iter 55100: loss 6.7205, time 542.52ms
+iter 55200: loss 6.6236, time 606.34ms
+iter 55300: loss 6.0630, time 590.76ms
+iter 55400: loss 6.0370, time 575.78ms
+iter 55500: loss 6.6766, time 608.93ms
+iter 55600: loss 6.7195, time 571.41ms
+iter 55700: loss 6.4505, time 508.93ms
+iter 55800: loss 5.9164, time 603.29ms
+iter 55900: loss 6.1826, time 609.94ms
+TRAIN CENT LOSS: tensor(6.7389, device='cuda:0') tensor(10.4751) end ratio: 0.0
+VAL CENT LOSS: tensor(8.5293, device='cuda:0') tensor(10.7278) end ratio: 0.0
+step 56000: train loss 6.7389, val loss 8.5293
+saving checkpoint to ckpt/0823svln
+iter 56000: loss 6.3890, time 24182.19ms
+iter 56100: loss 5.8470, time 601.84ms
+iter 56200: loss 6.5293, time 601.46ms
+iter 56300: loss 6.4645, time 567.59ms
+iter 56400: loss 6.1072, time 610.22ms
+iter 56500: loss 6.4869, time 567.77ms
+iter 56600: loss 6.4892, time 617.60ms
+iter 56700: loss 6.3061, time 601.74ms
+iter 56800: loss 5.7108, time 569.22ms
+iter 56900: loss 6.3694, time 610.49ms
+iter 57000: loss 6.7207, time 599.66ms
+iter 57100: loss 6.6089, time 559.31ms
+iter 57200: loss 6.3680, time 598.45ms
+iter 57300: loss 6.6735, time 567.36ms
+iter 57400: loss 5.9535, time 604.80ms
+iter 57500: loss 6.9208, time 538.77ms
+iter 57600: loss 6.2052, time 605.81ms
+iter 57700: loss 6.3248, time 590.10ms
+iter 57800: loss 5.8393, time 823.54ms
+iter 57900: loss 6.6343, time 835.39ms
+TRAIN CENT LOSS: tensor(6.8290, device='cuda:0') tensor(10.4867) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4219, device='cuda:0') tensor(10.7293) end ratio: 0.0
+step 58000: train loss 6.8290, val loss 8.4219
+saving checkpoint to ckpt/0823svln
+iter 58000: loss 6.3397, time 25587.48ms
+iter 58100: loss 6.1213, time 742.38ms
+iter 58200: loss 6.5568, time 795.87ms
+iter 58300: loss 7.1280, time 815.19ms
+iter 58400: loss 6.7889, time 799.03ms
+iter 58500: loss 6.5934, time 794.38ms
+iter 58600: loss 6.7065, time 738.05ms
+iter 58700: loss 6.4943, time 683.45ms
+iter 58800: loss 6.4010, time 696.09ms
+iter 58900: loss 6.3012, time 692.04ms
+iter 59000: loss 5.8751, time 687.07ms
+iter 59100: loss 6.2787, time 661.63ms
+iter 59200: loss 6.4145, time 664.07ms
+iter 59300: loss 6.4606, time 717.50ms
+iter 59400: loss 6.3769, time 718.53ms
+iter 59500: loss 6.4923, time 674.67ms
+iter 59600: loss 6.9847, time 693.15ms
+iter 59700: loss 6.2672, time 684.44ms
+iter 59800: loss 6.5839, time 699.14ms
+iter 59900: loss 6.2197, time 715.79ms
+TRAIN CENT LOSS: tensor(6.7268, device='cuda:0') tensor(10.4794) end ratio: 0.0
+VAL CENT LOSS: tensor(8.2135, device='cuda:0') tensor(10.7294) end ratio: 0.0
+step 60000: train loss 6.7268, val loss 8.2135
+saving checkpoint to ckpt/0823svln
+iter 60000: loss 6.1598, time 22591.29ms
+iter 60100: loss 6.7361, time 726.45ms
+iter 60200: loss 6.5042, time 652.21ms
+iter 60300: loss 6.1852, time 674.44ms
+iter 60400: loss 6.7538, time 648.79ms
+iter 60500: loss 6.1609, time 646.28ms
+iter 60600: loss 6.6918, time 576.36ms
+iter 60700: loss 6.8547, time 651.31ms
+iter 60800: loss 6.5231, time 669.05ms
+iter 60900: loss 6.1088, time 709.11ms
+iter 61000: loss 6.3500, time 654.74ms
+iter 61100: loss 6.3544, time 583.51ms
+iter 61200: loss 6.4093, time 585.99ms
+iter 61300: loss 6.0839, time 613.85ms
+iter 61400: loss 6.2745, time 606.01ms
+iter 61500: loss 5.5637, time 581.52ms
+iter 61600: loss 6.0018, time 582.51ms
+iter 61700: loss 6.1306, time 602.42ms
+iter 61800: loss 6.5778, time 603.60ms
+iter 61900: loss 6.2048, time 581.27ms
+TRAIN CENT LOSS: tensor(6.6469, device='cuda:0') tensor(10.4763) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4152, device='cuda:0') tensor(10.7286) end ratio: 0.0
+step 62000: train loss 6.6469, val loss 8.4152
+saving checkpoint to ckpt/0823svln
+iter 62000: loss 6.3759, time 24085.22ms
+iter 62100: loss 6.3352, time 601.30ms
+iter 62200: loss 6.1197, time 560.98ms
+iter 62300: loss 6.3950, time 508.74ms
+iter 62400: loss 6.6237, time 606.65ms
+iter 62500: loss 6.5782, time 609.28ms
+iter 62600: loss 6.3045, time 597.86ms
+iter 62700: loss 5.7422, time 609.03ms
+iter 62800: loss 6.3432, time 600.44ms
+iter 62900: loss 6.0716, time 544.32ms
+iter 63000: loss 6.2828, time 605.90ms
+iter 63100: loss 7.0131, time 607.89ms
+iter 63200: loss 5.9758, time 588.53ms
+iter 63300: loss 6.5583, time 610.24ms
+iter 63400: loss 6.4941, time 602.42ms
+iter 63500: loss 6.3104, time 616.61ms
+iter 63600: loss 6.4129, time 681.78ms
+iter 63700: loss 6.3680, time 610.37ms
+iter 63800: loss 6.2532, time 607.75ms
+iter 63900: loss 5.6623, time 606.39ms
+TRAIN CENT LOSS: tensor(6.6984, device='cuda:0') tensor(10.4768) end ratio: 0.0
+VAL CENT LOSS: tensor(8.2478, device='cuda:0') tensor(10.7316) end ratio: 0.0
+step 64000: train loss 6.6984, val loss 8.2478
+saving checkpoint to ckpt/0823svln
+iter 64000: loss 5.9219, time 24764.45ms
+iter 64100: loss 6.4686, time 609.67ms
+iter 64200: loss 6.3821, time 576.20ms
+iter 64300: loss 6.3768, time 614.66ms
+iter 64400: loss 6.7390, time 679.92ms
+iter 64500: loss 6.5500, time 648.70ms
+iter 64600: loss 6.0274, time 686.54ms
+iter 64700: loss 6.2025, time 651.07ms
+iter 64800: loss 6.2874, time 662.96ms
+iter 64900: loss 6.2053, time 650.21ms
+iter 65000: loss 6.3097, time 658.54ms
+iter 65100: loss 6.1616, time 664.65ms
+iter 65200: loss 5.9626, time 718.25ms
+iter 65300: loss 5.9623, time 720.30ms
+iter 65400: loss 6.2021, time 718.26ms
+iter 65500: loss 6.0747, time 711.80ms
+iter 65600: loss 5.7969, time 752.09ms
+iter 65700: loss 6.3844, time 734.77ms
+iter 65800: loss 6.2405, time 770.43ms
+iter 65900: loss 6.0456, time 724.81ms
+TRAIN CENT LOSS: tensor(6.6204, device='cuda:0') tensor(10.4817) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4022, device='cuda:0') tensor(10.7305) end ratio: 0.0
+step 66000: train loss 6.6204, val loss 8.4022
+saving checkpoint to ckpt/0823svln
+iter 66000: loss 5.8025, time 24662.87ms
+iter 66100: loss 6.6743, time 742.86ms
+iter 66200: loss 6.7550, time 720.09ms
+iter 66300: loss 5.7085, time 740.34ms
+iter 66400: loss 6.4841, time 752.49ms
+iter 66500: loss 5.6969, time 763.79ms
+iter 66600: loss 6.2657, time 738.22ms
+iter 66700: loss 6.4836, time 732.83ms
+iter 66800: loss 5.7567, time 749.59ms
+iter 66900: loss 6.2658, time 637.92ms
+iter 67000: loss 6.1570, time 704.08ms
+iter 67100: loss 6.0165, time 722.05ms
+iter 67200: loss 5.9515, time 729.37ms
+iter 67300: loss 6.3527, time 740.00ms
+iter 67400: loss 5.7499, time 697.52ms
+iter 67500: loss 5.6667, time 709.86ms
+iter 67600: loss 6.0156, time 708.38ms
+iter 67700: loss 5.9091, time 585.90ms
+iter 67800: loss 6.0306, time 597.49ms
+iter 67900: loss 6.2074, time 608.60ms
+TRAIN CENT LOSS: tensor(6.5601, device='cuda:0') tensor(10.4884) end ratio: 0.0
+VAL CENT LOSS: tensor(8.2361, device='cuda:0') tensor(10.7314) end ratio: 0.0
+step 68000: train loss 6.5601, val loss 8.2361
+saving checkpoint to ckpt/0823svln
+iter 68000: loss 5.8262, time 23778.69ms
+iter 68100: loss 5.8854, time 597.56ms
+iter 68200: loss 6.4899, time 514.77ms
+iter 68300: loss 6.3540, time 588.25ms
+iter 68400: loss 5.9349, time 607.30ms
+iter 68500: loss 6.4163, time 591.98ms
+iter 68600: loss 6.4380, time 595.75ms
+iter 68700: loss 6.2658, time 601.97ms
+iter 68800: loss 5.8234, time 589.18ms
+iter 68900: loss 6.5973, time 561.12ms
+iter 69000: loss 5.8659, time 580.60ms
+iter 69100: loss 5.9996, time 596.97ms
+iter 69200: loss 6.1791, time 580.09ms
+iter 69300: loss 6.0155, time 592.08ms
+iter 69400: loss 6.4007, time 628.23ms
+iter 69500: loss 6.2031, time 619.81ms
+iter 69600: loss 6.3593, time 620.39ms
+iter 69700: loss 6.3803, time 655.23ms
+iter 69800: loss 7.1131, time 590.72ms
+iter 69900: loss 6.6415, time 617.30ms
+TRAIN CENT LOSS: tensor(6.5758, device='cuda:0') tensor(10.4799) end ratio: 0.0
+VAL CENT LOSS: tensor(8.4718, device='cuda:0') tensor(10.7313) end ratio: 0.0
+step 70000: train loss 6.5758, val loss 8.4718
+saving checkpoint to ckpt/0823svln
+iter 70000: loss 6.1058, time 23426.65ms
+iter 70100: loss 6.2779, time 608.57ms
+iter 70200: loss 6.0976, time 529.23ms
+iter 70300: loss 5.9851, time 600.86ms
+iter 70400: loss 6.2188, time 606.64ms
+iter 70500: loss 6.4196, time 599.28ms
+iter 70600: loss 6.3030, time 604.33ms
+iter 70700: loss 6.0214, time 590.15ms
+iter 70800: loss 6.5696, time 567.24ms
+iter 70900: loss 5.8125, time 577.98ms
+iter 71000: loss 6.3169, time 721.09ms
+iter 71100: loss 5.6758, time 729.59ms
+iter 71200: loss 6.4515, time 728.06ms
+iter 71300: loss 6.0136, time 816.51ms
+iter 71400: loss 5.9213, time 790.56ms
+iter 71500: loss 5.9656, time 777.63ms
+iter 71600: loss 5.9616, time 817.20ms
+iter 71700: loss 6.5051, time 823.69ms
+iter 71800: loss 5.9873, time 573.21ms
+iter 71900: loss 5.9507, time 601.65ms
+TRAIN CENT LOSS: tensor(6.4945, device='cuda:0') tensor(10.4891) end ratio: 0.0
+VAL CENT LOSS: tensor(8.3616, device='cuda:0') tensor(10.7289) end ratio: 0.0
+step 72000: train loss 6.4945, val loss 8.3616
+saving checkpoint to ckpt/0823svln
+iter 72000: loss 6.0047, time 22932.19ms
+iter 72100: loss 5.8036, time 595.29ms
+iter 72200: loss 6.4028, time 603.50ms
+iter 72300: loss 5.9293, time 609.87ms
+iter 72400: loss 6.6059, time 565.45ms
+iter 72500: loss 6.0859, time 586.80ms
+iter 72600: loss 6.1050, time 685.98ms
+iter 72700: loss 6.2524, time 720.22ms
+iter 72800: loss 5.9115, time 719.28ms
+iter 72900: loss 6.2369, time 671.61ms
+iter 73000: loss 5.7769, time 671.77ms
+iter 73100: loss 6.6904, time 691.69ms
+iter 73200: loss 5.7770, time 696.94ms
+iter 73300: loss 5.6059, time 651.18ms
+iter 73400: loss 6.1578, time 634.86ms
+iter 73500: loss 6.2620, time 662.49ms
+iter 73600: loss 6.4304, time 653.94ms
+iter 73700: loss 6.1682, time 671.31ms
+iter 73800: loss 5.7721, time 651.62ms
+iter 73900: loss 5.8749, time 640.51ms
+TRAIN CENT LOSS: tensor(6.4859, device='cuda:0') tensor(10.4769) end ratio: 0.0
+VAL CENT LOSS: tensor(8.2730, device='cuda:0') tensor(10.7307) end ratio: 0.0
+step 74000: train loss 6.4859, val loss 8.2730
+saving checkpoint to ckpt/0823svln
+iter 74000: loss 6.6073, time 24040.40ms
+iter 74100: loss 5.9436, time 621.48ms
+iter 74200: loss 6.5983, time 598.06ms
+iter 74300: loss 6.0344, time 604.67ms
+iter 74400: loss 5.8264, time 562.44ms
+iter 74500: loss 5.9676, time 589.41ms
+iter 74600: loss 6.3405, time 592.45ms
+iter 74700: loss 6.1048, time 579.90ms
+iter 74800: loss 6.1921, time 583.23ms
+iter 74900: loss 5.7912, time 630.44ms
+iter 75000: loss 6.0681, time 599.06ms
+iter 75100: loss 6.5034, time 584.36ms
+iter 75200: loss 6.4795, time 605.01ms
+iter 75300: loss 6.0323, time 580.66ms
+iter 75400: loss 6.0011, time 605.95ms
+iter 75500: loss 6.0967, time 613.28ms
+iter 75600: loss 6.2374, time 561.83ms
+iter 75700: loss 6.0609, time 601.90ms
+iter 75800: loss 6.5062, time 556.07ms
+iter 75900: loss 6.0404, time 653.85ms
+TRAIN CENT LOSS: tensor(6.5100, device='cuda:0') tensor(10.4810) end ratio: 0.0
+VAL CENT LOSS: tensor(8.2527, device='cuda:0') tensor(10.7316) end ratio: 0.0
+step 76000: train loss 6.5100, val loss 8.2527
+saving checkpoint to ckpt/0823svln
+iter 76000: loss 5.3154, time 24012.54ms
+iter 76100: loss 5.5181, time 546.59ms
+iter 76200: loss 6.1387, time 620.20ms
+iter 76300: loss 6.2207, time 666.06ms
+iter 76400: loss 5.8318, time 653.48ms
+iter 76500: loss 6.0576, time 650.86ms
+iter 76600: loss 6.4694, time 636.63ms
+iter 76700: loss 5.8497, time 630.05ms
+iter 76800: loss 5.8243, time 646.34ms
+iter 76900: loss 6.1293, time 642.65ms
+iter 77000: loss 5.8161, time 618.53ms
+iter 77100: loss 5.7547, time 553.50ms
+iter 77200: loss 6.1152, time 595.91ms
+iter 77300: loss 5.6835, time 641.75ms
+iter 77400: loss 6.3375, time 675.93ms
+iter 77500: loss 5.6752, time 602.44ms
+iter 77600: loss 6.6182, time 607.93ms
+iter 77700: loss 5.9364, time 604.03ms
+iter 77800: loss 5.6542, time 603.39ms
+iter 77900: loss 6.5230, time 610.33ms
+TRAIN CENT LOSS: tensor(6.4677, device='cuda:0') tensor(10.4861) end ratio: 0.0
+VAL CENT LOSS: tensor(8.1884, device='cuda:0') tensor(10.7279) end ratio: 0.0
+step 78000: train loss 6.4677, val loss 8.1884
+saving checkpoint to ckpt/0823svln
+iter 78000: loss 6.1797, time 23367.66ms
+iter 78100: loss 6.0779, time 529.79ms
+iter 78200: loss 5.9451, time 591.88ms
+iter 78300: loss 6.3283, time 579.38ms
+iter 78400: loss 6.0590, time 635.66ms
+iter 78500: loss 5.6812, time 641.29ms
+iter 78600: loss 5.8023, time 661.79ms
+iter 78700: loss 5.8689, time 683.68ms
+iter 78800: loss 6.2960, time 593.70ms
+iter 78900: loss 6.5304, time 661.57ms
+iter 79000: loss 6.4070, time 635.23ms
+iter 79100: loss 6.2658, time 691.35ms
+iter 79200: loss 5.9522, time 735.51ms
+iter 79300: loss 6.3665, time 790.90ms
+iter 79400: loss 6.0642, time 768.52ms
+iter 79500: loss 6.1833, time 738.94ms
+iter 79600: loss 6.2956, time 770.63ms
+iter 79700: loss 6.4589, time 759.72ms
+iter 79800: loss 5.9705, time 781.33ms
+iter 79900: loss 5.8486, time 712.01ms
+TRAIN CENT LOSS: tensor(6.3678, device='cuda:0') tensor(10.4947) end ratio: 0.0
+VAL CENT LOSS: tensor(8.2779, device='cuda:0') tensor(10.7274) end ratio: 0.0
+step 80000: train loss 6.3678, val loss 8.2779
+saving checkpoint to ckpt/0823svln
+iter 80000: loss 5.7519, time 24688.46ms
+iter 80100: loss 5.9609, time 754.07ms
+iter 80200: loss 5.4892, time 750.73ms
+iter 80300: loss 6.0105, time 695.13ms
+iter 80400: loss 6.1322, time 732.93ms
+iter 80500: loss 6.2109, time 756.74ms
+iter 80600: loss 5.8762, time 714.33ms
+iter 80700: loss 6.2323, time 761.03ms
+iter 80800: loss 6.5991, time 7084.39ms
+iter 80900: loss 5.5219, time 606.59ms
+iter 81000: loss 6.1853, time 597.75ms
+iter 81100: loss 5.8929, time 580.34ms
+iter 81200: loss 6.2308, time 613.70ms

@@ -1,0 +1,117 @@
+Overriding: out_dir = ckpt/0823svln2
+Overriding: resume_ckpt = ckpt/0823mae_svln/ckpt100000.pt
+Overriding: eval_interval = 5000
+1756104523.7720547 {'out_dir': 'ckpt/0823svln2', 'eval_interval': 5000, 'log_interval': 100, 'eval_only': False, 'always_save_checkpoint': True, 'init_from': 'resume', 'resume_ckpt': 'ckpt/0823mae_svln/ckpt100000.pt', 'gradient_accumulation_steps': 1, 'batch_size': 128, 'block_size': 1300, 'max_seq_length': 25, 'decay_ratio': 0.5, 'use_SVLN': True, 'n_layer': 4, 'n_head': 12, 'n_embd': 768, 'dropout': 0.2, 'bias': False, 'pe2': 13, 'learning_rate': 1e-05, 'max_iters': 200000, 'weight_decay': 0.1, 'beta1': 0.9, 'beta2': 0.95, 'grad_clip': 1.0, 'target_update_tau': 0.005, 'decay_lr': True, 'warmup_iters': 1000, 'lr_decay_iters': 200000, 'min_lr': 1.0000000000000002e-06, 'device': 'cuda', 'dtype': 'float32'}
+tokens per iteration will be: 166,400
+Using 1351 scans
+Using 60 scans
+2679 data from 515 paths
+Using 10 scans
+6572 data from 1328 paths
+Resuming training from ckpt/0823mae_svln/ckpt100000.pt
+WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0
+WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0
+WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0
+WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0
+number of parameters: 29.50M
+[] ['mae_headI.0.weight', 'mae_headI.0.bias', 'mae_headI.2.weight', 'mae_headI.2.bias', 'mae_headT.0.weight', 'mae_headT.0.bias', 'mae_headT.2.weight', 'mae_headT.2.bias', 'mae_headA.0.weight', 'mae_headA.0.bias', 'mae_headA.2.weight', 'mae_headA.2.bias']
+num decayed parameter tensors: 22, with 30,502,656 parameters
+num non-decayed parameter tensors: 12, with 9,216 parameters
+using fused AdamW: False
+TRAIN CENT LOSS: tensor(272.7104, device='cuda:0') tensor(10.4839) end ratio: 0.0
+VAL CENT LOSS: tensor(277.6795, device='cuda:0') tensor(10.7266) end ratio: 0.0
+step 0: train loss 272.7104, val loss 277.6795
+iter 0: loss 269.3901, time 31305.11ms
+iter 100: loss 142.6262, time 762.54ms
+iter 200: loss 36.1477, time 726.70ms
+iter 300: loss 21.9665, time 744.87ms
+iter 400: loss 19.0204, time 757.39ms
+iter 500: loss 17.3148, time 749.04ms
+iter 600: loss 16.8879, time 752.30ms
+iter 700: loss 15.3701, time 773.57ms
+iter 800: loss 15.5893, time 743.06ms
+iter 900: loss 13.8478, time 628.07ms
+iter 1000: loss 13.7516, time 646.25ms
+iter 1100: loss 13.4395, time 628.90ms
+iter 1200: loss 12.3839, time 653.04ms
+iter 1300: loss 12.6379, time 649.70ms
+iter 1400: loss 11.1178, time 633.15ms
+iter 1500: loss 11.7924, time 593.27ms
+iter 1600: loss 11.3771, time 627.46ms
+iter 1700: loss 10.5790, time 651.95ms
+iter 1800: loss 11.1029, time 609.42ms
+iter 1900: loss 10.4435, time 595.22ms
+iter 2000: loss 10.6334, time 594.24ms
+iter 2100: loss 10.0621, time 614.08ms
+iter 2200: loss 9.5514, time 584.30ms
+iter 2300: loss 8.9916, time 614.72ms
+iter 2400: loss 8.9267, time 615.96ms
+iter 2500: loss 9.5688, time 611.11ms
+iter 2600: loss 9.2617, time 589.13ms
+iter 2700: loss 9.1344, time 605.93ms
+iter 2800: loss 9.0116, time 532.22ms
+iter 2900: loss 9.3275, time 589.61ms
+iter 3000: loss 9.5889, time 542.80ms
+iter 3100: loss 9.5204, time 481.35ms
+iter 3200: loss 9.0232, time 583.38ms
+iter 3300: loss 8.8937, time 622.63ms
+iter 3400: loss 9.1058, time 611.72ms
+iter 3500: loss 8.7917, time 562.84ms
+iter 3600: loss 8.9836, time 615.97ms
+iter 3700: loss 9.0686, time 574.21ms
+iter 3800: loss 8.2168, time 577.33ms
+iter 3900: loss 8.7599, time 600.68ms
+iter 4000: loss 8.4044, time 606.98ms
+iter 4100: loss 8.2478, time 613.19ms
+iter 4200: loss 8.6672, time 567.30ms
+iter 4300: loss 8.6500, time 595.59ms
+iter 4400: loss 8.5340, time 538.93ms
+iter 4500: loss 8.6516, time 605.61ms
+iter 4600: loss 8.7379, time 615.76ms
+iter 4700: loss 8.6846, time 557.68ms
+iter 4800: loss 8.6428, time 573.73ms
+iter 4900: loss 8.9378, time 597.11ms
+TRAIN CENT LOSS: tensor(8.8059, device='cuda:0') tensor(10.4825) end ratio: 0.0
+VAL CENT LOSS: tensor(8.8688, device='cuda:0') tensor(10.7296) end ratio: 0.0
+step 5000: train loss 8.8059, val loss 8.8689
+saving checkpoint to ckpt/0823svln2
+iter 5000: loss 8.5585, time 27325.45ms
+iter 5100: loss 8.6771, time 698.87ms
+iter 5200: loss 8.3958, time 708.73ms
+iter 5300: loss 8.5513, time 665.08ms
+iter 5400: loss 8.6033, time 659.24ms
+iter 5500: loss 8.8264, time 665.13ms
+iter 5600: loss 8.0189, time 649.45ms
+iter 5700: loss 8.3491, time 671.16ms
+iter 5800: loss 8.8391, time 686.59ms
+iter 5900: loss 8.7236, time 696.16ms
+iter 6000: loss 8.3872, time 648.45ms
+iter 6100: loss 7.9753, time 656.90ms
+iter 6200: loss 8.8639, time 673.13ms
+iter 6300: loss 8.2004, time 625.61ms
+iter 6400: loss 7.8810, time 692.79ms
+iter 6500: loss 8.6745, time 630.75ms
+iter 6600: loss 8.4535, time 682.80ms
+iter 6700: loss 8.3013, time 689.34ms
+iter 6800: loss 7.9916, time 684.53ms
+iter 6900: loss 8.1532, time 667.27ms
+iter 7000: loss 8.1504, time 657.74ms
+iter 7100: loss 7.9546, time 671.51ms
+iter 7200: loss 8.1243, time 656.09ms
+iter 7300: loss 7.9971, time 657.93ms
+iter 7400: loss 8.0515, time 674.97ms
+iter 7500: loss 7.8485, time 752.01ms
+iter 7600: loss 8.6300, time 710.12ms
+iter 7700: loss 7.5088, time 742.50ms
+iter 7800: loss 7.6888, time 729.07ms
+iter 7900: loss 7.8864, time 727.83ms
+iter 8000: loss 8.1163, time 718.85ms
+iter 8100: loss 7.9464, time 755.52ms
+iter 8200: loss 7.8168, time 698.78ms
+iter 8300: loss 8.2144, time 613.53ms
+iter 8400: loss 7.7794, time 597.55ms
+iter 8500: loss 7.8706, time 603.68ms
+iter 8600: loss 8.1574, time 580.42ms
+iter 8700: loss 7.4494, time 607.82ms
+iter 8800: loss 7.5465, time 603.43ms
+iter 8900: loss 8.0552, time 593.02ms
