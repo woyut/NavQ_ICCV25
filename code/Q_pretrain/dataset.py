@@ -43,7 +43,7 @@ class ClusterDataset(Dataset):
         self.decay_ratio = decay_ratio
         
         if split == "train" and use_SVLN:
-            self.shortest_paths = np.load('Q_files/shortest_path_all.zip', allow_pickle=True).item()
+            self.shortest_paths = np.load('Q_files/shortest_path_all.npy', allow_pickle=True).item()
         else:
             self.shortest_paths = np.load('Q_files/shortest_path_M.npy', allow_pickle=True).item()
         
@@ -113,7 +113,7 @@ class ClusterDataset(Dataset):
         for k in self.fts_text:
             self.fts_text[k] = self.fts_text[k].astype(np.float32).reshape(3, 12, 512).mean(axis=0)
         if use_SVLN:
-            fts_text1 = np.load("../datasets/text_fts_LangNavGlobal_SVLN0123beam_5_50-cap.npy", allow_pickle=True).item()
+            fts_text1 = np.load("../datasets/text_fts_LangNavGlobal_SVLN.npy", allow_pickle=True).item()
             for k in fts_text1:
                 self.fts_text[k] = fts_text1[k].astype(np.float32).reshape(3, 12, 512).mean(axis=0)
         
