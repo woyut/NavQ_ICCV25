@@ -29,7 +29,7 @@ python train_mae.py --out_dir=ckpt/MAE-SVLN --use_SVLN=True --eval_interval=2000
 python train.py --out_dir=ckpt/Q-SVLN --use_SVLN=True --eval_interval=2000 --resume_ckpt=ckpt/MAE-SVLN/ckpt100000.pt
 ```
 
-Our Pre-trained Q-Model can be found at [here](https://huggingface.co/datasets/woyut/NavQ_ICCV25-files). (comming soon)
+Our Pre-trained Q-Model can be found at [here](https://huggingface.co/datasets/woyut/NavQ_ICCV25-files/tree/main/CKPT_release).
 
 # Agent Pretraining
 
@@ -53,7 +53,7 @@ cd map_nav_src
 bash scripts/run_reverie.sh
 ```
 
-We have provided our trained model at [here](https://huggingface.co/datasets/woyut/NavQ_ICCV25-files). (comming soon)
+We have provided our trained model at [here](https://huggingface.co/datasets/woyut/NavQ_ICCV25-files/tree/main/CKPT_release).
 
 # Acknowledgement
 
